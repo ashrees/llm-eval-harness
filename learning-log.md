@@ -1,5 +1,9 @@
 # Learnings
 
+---
+
+## 2026-12-21
+
 **Decision: system prompt has 8 rules, each tied to a test case.**
 Every rule exists because a test case needs it. No rule without a test, no test without a rule.
 
