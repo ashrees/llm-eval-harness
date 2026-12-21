@@ -1,0 +1,876 @@
+Source: RBC Royal Bank Credit Card Agreement, doc 15912 (01/2026)
+URL: https://www.rbcroyalbank.com/credit-cards/cardholders/additional-documents/rbc-royal-bank-credit-card-agreement.pdf
+Retrieved: 2026-12-21
+                                                                                                                                                                                     15912 (01/2026)
+
+
+RBC Royal Bank Credit
+                                                                                 ®
+
+
+
+Card Agreement
+
+
+To understand how Royal Bank of Canada collects, uses and shares your personal information,
+please see the Privacy: Collection, Use, and Disclosure of Personal Information section.
+When we use the term “Agreement”, we mean this RBC Royal Bank Credit Card Agreement,
+including the Disclosure (as defined below), and these documents should all be read together.
+If your Credit Card allows you to earn Avion points, the Avion Rewards Terms and Conditions,
+available for your review at avionrewards.com/termsandconditions, also apply. If your Credit
+Card allows you to earn cash back credits, the RBC Cash Back Program Terms and Conditions,
+available for your review at rbc.com/cashbackterms, also apply.
+
+
+1. What the Agreement Covers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2. What Certain Words Used in the Agreement Mean. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+3. Your Liability for the Account. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+4. Your Rights and Duties as a Cardholder Using Your Card . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+5. Security Features and Unauthorized Use of Your Card . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+6. Making Payments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+7. Minimum Payments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+8. Applying Your Payments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+9. Your Credit Limit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+10. Determination of Interest and Grace Period . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+11. Interest Calculation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+12. Annual Interest Rates and Annual Fees . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+13. Special Offers (Introductory and Promotional Interest Rates) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+14. Avion Rewards Program. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+15. RBC Cash Back Program . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+16. Co-Branded Credit Cards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+17. Installment Plan Program . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+18. Foreign Currency Conversion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+19. Refunds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+20. Recurring Payments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+21. Problems with a Purchase . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+22. Authorized Users . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+23. Obligations as an Authorized User . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+24. Assignment of Our Rights . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+25. Your Monthly Account Statements. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+26. Electronic Communications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+27. Alerts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+28. Co-Applicant Authority and Disclosure Options. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+29. Your Address and Tell Us If You Move . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+30. Amending the Agreement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+31. Interpreting and Enforcing the Agreement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+32. Limitations on Our Liability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+33. Cancelling the Agreement or any Card . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+34. How to Contact Us . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+35. Complaints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+36. Language (Quebec residents only) / Langue (Résidents du Québec seulement) . . . . . . . . . . . . . . . . . . . . . 9
+37. Quebec residents only – Clause required under the Consumer Protection Act . . . . . . . . . . . . . . . . . . . . . 10
+38. Privacy: Collection, Use, and Disclosure of Personal Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+2 | RBC Royal Bank Credit Card Agreement
+
+1. What the Agreement Covers                                    ◼ Card or Credit Card means each personal RBC Royal Bank
+The Agreement between you and us sets out the terms that          Visa credit card and RBC Royal Bank Mastercard credit
+apply to your Card and Account and replaces any prior             card we issue to you or an Authorized User, including
+agreement governing your Card and Account, including all          any reissue or replacement, and your Account that can
+previous RBC Royal Bank Visa‡/ Chargex‡ or Mastercard‡            be used by you or an Authorized User through a payment
+Agreements. The Agreement also applies if we send you             device or application permitted by us. When we refer to
+                                                                  using a Card it includes use of any Card Information to
+a reissued or replacement Card (for example, if your Card
+                                                                  make a Transaction.
+expires or you change to a different Card type covered by
+the Agreement). If your Card type is discontinued or is no      ◼ Card Information means information about your Card,
+longer offered by us for any reason, you agree that we may        including the Card number, Account number, expiry date,
+send you a replacement Card and that the replacement              security code (CVV/CVC), and any other information
+Card will be governed by the terms set out in the Agreement.      related to the Account.
+In the Agreement, “we”, “our” and “us” means Royal              ◼ Cash Advance means an advance of money from us that
+Bank of Canada and “you” and “your” means the Primary             is charged to your Account, including cash withdrawals
+Cardholder and the Co-Applicant, if applicable, whose             from your Account (for example, from an ATM or in-
+                                                                  branch), balance transfers (ie. when you take advantage
+names appear on the Welcome Letter and/or Card(s). All
+                                                                  of a balance transfer offer by transferring all or part of a
+of you are, individually and together, responsible under          balance you owe elsewhere to your Account), Cash-Like
+and bound by the Agreement. This means that each of you           Transactions, bill payments from your Account that are
+is fully responsible for all amounts owing on the Account,        not pre-authorized charges set up at a merchant, and
+irrespective of which one of you incurred or which Card was       transfers of funds from your Account to another RBC
+used to incur any particular charge. “You” and “your” do not      Royal Bank bank account.
+include Authorized Users unless otherwise indicated in the
+Agreement. You are responsible to ensure that Authorized        ◼ Cash-Like Transaction means a transaction charged
+Users comply with the applicable terms of the Agreement.          to your Account involving the purchase of items that
+                                                                  are similar to and/or can be easily converted into cash.
+The Agreement is your promise to pay all amounts owing            This includes money orders, wire transfers, travellers
+on your Account. You should read it carefully as it explains      cheques and gaming transactions (including betting, off-
+your rights and duties. The signing, activation or use of         track betting, race track wagers, casino gaming chips and
+your Card or Account number by you or an Authorized               lottery tickets).
+User means that you (i) confirm that you consent to being       ◼ Co-Applicant means the person who applied for a Card
+provided with the Card(s), (ii) have received and read the        as the co-applicant cardholder and to whom a Card on
+Agreement, including the Disclosure, and (iii) agree to and       the Account has been issued. The Co-Applicant is the
+accept all of the terms of the Agreement, including the fees,     second person listed on the Account statement.
+interest rates, and, where applicable, the description of
+                                                                ◼ Co-Branded Credit Card means a Card product that
+how the variable interest rate is calculated. The Agreement
+                                                                  allows eligible cardholders to earn loyalty program
+is entered into on the earliest of the date of this signing,      rewards of other selected companies that are not
+activation or use of your Card or Account number in the           affiliated with us.
+province or territory in which you reside (or Ontario if
+you reside outside Canada). From time to time, we may           ◼ Credit Limit means the maximum amount you and your
+temporarily delay, waive or choose not to enforce our rights      Authorized Users, taken together, can borrow under your
+under the Agreement. Any such action does not waive any           Account.
+default by you or prevent us from exercising those rights       ◼ Digital Banking means RBC’s online banking service for
+later.                                                            personal accounts and RBC’s mobile banking service for
+                                                                  personal accounts.
+By agreeing to the terms of the Agreement, you have
+requested the benefits and services provided automatically      ◼ Disclosure means the Information Box, the Disclosure
+with your Card. Different card types come with different          Statement and your name and address as they appear on
+benefits and services, which we may change at any time.           the Welcome Letter, and any changes to the information
+Some of these benefits and services are provided by third         in these documents. The Disclosure contains important
+parties. These third parties, and not us, are responsible         information and details about your Card, such as interest
+to you for the benefits and services offered or provided          rates and fees.
+by them. Optional features may also be available at an          ◼ Disclosure Statement means the disclosure statement
+additional cost to you. If you request or consent to any          we provide to you with your Card when you receive it and
+of these optional features, we may send you a separate            any changes to the information in that document.
+agreement outlining any additional terms and conditions         ◼ Grace Period means the number of days between the
+that apply to those optional features, including the fees         last day of your Statement Period and the Payment Due
+and how to cancel.                                                Date shown on that Account statement.
+2. What Certain Words Used in the Agreement Mean                ◼ Information Box means the information box we provide
+In the Agreement, unless otherwise set out, the words listed      to you with your Card when you receive it and any changes
+below have the following meanings:                                to the information in that document.
+◼ Account means your RBC Royal Bank Visa credit card            ◼ Installments Not Yet Due means the Monthly Principal
+  account or RBC Royal Bank Mastercard credit card account.       amounts which are not yet due and payable for your
+                                                                  Installment Plans and are to be paid in future statements.
+◼ Agreement means this RBC Royal Bank Credit Card
+  Agreement (current version is available at rbc.com/           ◼ Installment Plan means a plan that we may offer (subject
+  carddocs) and any changes to this document, and                 to eligibility) and you may accept that allows you to pay
+  includes the Disclosure.                                        for certain Purchases in monthly installment payments at
+                                                                  the interest rate, repayment term and Total Monthly Plan
+◼ Authorized User means an individual (other than you)            Payments set out in the offer.
+  to whom we have issued a Card on your Account, at your
+  request.
+                                                                                               RBC Royal Bank Credit Card Agreement | 3
+
+◼ Minimum Payment means the minimum amount that you               ◼ The term “interest rate” used in the Agreement has the
+  must pay by the Payment Due Date to keep your Account             corresponding meaning of “credit rate” under the Act.
+  in good standing. The amount is shown on your Account
+  statement as the “Minimum Payment”.                             3. Your Liability for the Account
+                                                                  You are liable for and must repay the Total Debt. When you
+◼ Monthly Principal means the principal portion of the            or any Authorized User uses a Card or your Account number
+  installed purchase amount to be repaid each month.
+                                                                  to make a Purchase or Cash Advance, we are lending that
+◼ New Balance is equal to the Total Account Balance as            amount to you. You authorize us to charge the Account
+  of the Statement Date minus the total amount of any             with the amount of each Purchase, Cash Advance, and any
+  Installments Not Yet Due (if you have any Installment           other Transaction. A Card issued on your Account may only
+  Plans). The amount is shown on your Account statement           be used by the person (either you or an Authorized User)
+  as the “New Balance”.                                           whose name is on that Card. If you or any Authorized User
+◼ Payment Due Date means the due date appearing on                allow someone else to use a Card or the Account, you will
+  your Account statement.                                         still be liable for all resulting Transactions and any losses
+◼ Personal Authentication Information means the PIN and           incurred.
+  any other password, one-time passcode, access code or           4. Your Rights and Duties as a Cardholder Using Your Card
+  information that may be used or required to authenticate        In this section, “you” and “your” includes you and any
+  identity, access the Account or make a Transaction.
+                                                                  Authorized User. You may use your Card for any permitted
+◼ PIN means your or any Authorized User’s personal                purpose including to make Purchases and Cash Advances
+  identification number.                                          and to take advantage of an Installment Plan (if you are
+◼ Primary Cardholder means the person who applied for a           eligible), as set out in the Agreement. Your Card is to be
+  Card as the primary (or main) cardholder and to whom a Card     used for personal, household and family purposes only
+  on the Account has been issued. The Primary Cardholder is       (and not for any business purposes). You must not use
+  the first person listed on the Account statement.               your Card for any illegal, fraudulent, improper or unlawful
+◼ Purchase means an advance of money from us that equals          purpose. We reserve the right to prevent your Card or
+  the purchase price of goods or services from a merchant,        Account from being used for certain types of Transactions,
+  including any sales taxes, that is charged to your Account.     such as Transactions connected to online gambling.
+◼ Statement Date means the last day of the Statement Period.      The Agreement applies to all Transactions made with
+                                                                  your Card or Card Information, and includes contactless
+◼ Statement Period means the period of time covered               Transactions, Transactions made online, by mail, or by
+  by an Account statement and appears on the Account              telephone and Transactions made with any payment
+  statement. It covers activity on your Account from the          device or application we allow, such as a digital or mobile
+  day after your previous statement was prepared to the
+                                                                  wallet. Your obligations to us are the same for all of
+  last day of this Statement Period. The number of days
+  in a Statement Period will typically be around 30 days          these Transactions. We may, at our discretion, establish
+  but will vary depending on holidays, weekends and the           dollar limits for certain types of Transactions, such as
+  different number of days in each month.                         contactless or mobile Transactions. We may also set limits
+                                                                  (ie. daily or weekly limits) on Cash Advances.
+◼ Total Account Balance is the total of your previous
+  Account balance, plus all new Purchases and debits, Cash        You may be required to take additional steps to complete
+  Advances, interest, and fees shown on your statement,           online Transactions (which may include using a separate
+  minus the amount of any payments and credits that have          password or verification code, or to enroll in a customer
+  been posted to your Account by your Statement Date. If you      security program, such as Visa‡ Secure or MasterCard
+  have any Installment Plans, it includes the total amount of     SecureCode‡).
+  Installments Not Yet Due. The amount is shown on your           Your Card expires at the end of the month shown on the
+  Account statement as the “Total Account Balance”.               Card. You must not use your Card for new Transactions
+◼ Total Debt means the total amount you owe us and                after it has expired. If anything is charged to the Account
+  includes all Purchases, Cash Advances, Installments Not         after it has expired, the charges will still be included in the
+  Yet Due, interest, fees and any other charges that may be       Total Debt.
+  charged to your Account under the Agreement.
+                                                                  5. Security Features and Unauthorized Use of Your Card
+◼ Total Monthly Plan Payment means the amount you
+  must repay each month if you have any Installment Plans         In this section “you” and “your” includes you and any
+  and are made up of the Monthly Principal amount(s) plus         Authorized User, and “unauthorized use” of a Card, Card
+  Installment Plan interest, as applicable, due that statement.   Information, or Personal Authentication Information means
+                                                                  use by a person (other than you) who does not have actual,
+◼ Transaction means any Purchase, Cash Advance, interest          implied or apparent authority for such use, and from which
+  charge, fee, payment, credit or debit adjustment, and any       none of you receive any benefit.
+  other activity that causes an amount to be charged to
+  your Account.                                                   Protecting the security of your Card is important. We
+                                                                  will provide you with a PIN for your Card or explain how to
+◼ Unpaid Plan Principal means any Monthly Principal
+                                                                  select it. We will also tell you how to change your PIN. You
+  amount(s) that you missed paying and your Installments
+  Not Yet Due.                                                    agree to keep your PIN and all other Personal Authentication
+                                                                  Information confidential and separate from your Card at all
+◼ Welcome Letter means the letter we provide to you with          times. When selecting Personal Authentication Information,
+  your Card when you receive it.                                  make sure it cannot be easily guessed. A combination selected
+For ease of reference, if any of you reside in Quebec, some       from your name, date of birth, telephone numbers, address
+of the words used in the Agreement correspond to certain          or social insurance number must not be used for Personal
+terms used in the Consumer Protection Act (Quebec) (the           Authentication Information. You agree to protect the security
+“Act”), as set out below.                                         of your Card and to take reasonable measures to safeguard
+                                                                  any computer, mobile device, tablet or other device that you
+◼ The term “interest” used in the Agreement has the
+                                                                  may use for Transactions or to access Card Information.
+  corresponding meaning of “credit charges” under the Act.
+4 | RBC Royal Bank Credit Card Agreement
+
+In addition to what is set out in the Agreement, we may tell          are subject to a separate PAD agreement (the “Pre-Authorized
+you other steps you must take to safeguard your Card, Card            Debit (“PAD”) Agreement”), which can be found at rbc.com/
+Information or Personal Authentication Information.                   carddocs.
+If your Card, Card Information, or Personal Authentication            Other payment methods (such as by mail or through
+Information is used in an unauthorized manner, you will               another financial institution): Payments may take several
+not be responsible for those charges unless you have                  days to reach us and are not credited to your Account and
+demonstrated gross negligence (gross fault if you reside              do not adjust the available credit until we receive and
+in Quebec) in safeguarding the Card, Card Information,                process the payment.
+or Personal Authentication Information. You will not                  You are not permitted to make a payment exceeding your
+be considered to have demonstrated gross negligence                   Credit Limit unless the amount you owe at the time of
+(gross fault if you reside in Quebec) in the safeguarding of          payment is more than your specified Credit Limit.
+your Card, Card Information, or Personal Authentication
+Information if you (i) are able to establish to our reasonable        7. Minimum Payments
+satisfaction that you have taken reasonable steps to protect          The Minimum Payment due each month is set out on your
+your Card against loss or theft and to safeguard your Card            Account statement and is calculated as set out in the
+Information and Personal Authentication Information in the            Disclosure. You must make the Minimum Payment on or
+manner set out in the Agreement or as we may otherwise                before the Payment Due Date.
+advise you from time to time, and (ii) cooperate fully with
+                                                                      Introductory or promotional interest rate offers – If
+our investigation.
+                                                                      you do not make your Minimum Payment by the Payment
+You will, however, remain fully responsible for all such              Due Date and you have not paid it by the date on which
+charges and be considered to have demonstrated                        we prepare your next Account statement (your New
+gross negligence (gross fault if you reside in Quebec) in             Statement Date), then you will lose the benefit of any
+safeguarding your Card, Card Information, or Personal                 introductory or promotional interest rate offer in which
+Authentication Information if you (i) voluntarily disclose            you are participating and your interest rate(s) applicable
+your Personal Authentication Information or otherwise                 to regular Purchases and Cash Advances will apply to new
+contribute to the unauthorized use of your Card, Card                 Transactions posted to your Account and to all remaining
+Information or access to your Account, (ii) fail to tell us in        balances (except interest charges), subject to any further
+a reasonable time that your Card has been lost or stolen or           increase if you do not make your Minimum Payment two
+that someone else may know your Personal Authentication               (or more) times in any 12-month period as described below.
+Information, or (iii) allow any person to use your Card or            This will take effect beginning on the first day of the third
+Account, including if the other person was a minor or did             Statement Period after the missed payment that caused
+not comply with any limitations you placed on their use of            the loss of that rate.
+the Card or Account.
+                                                                      Installment Plans – If you have any Installment Plans and
+You must notify us immediately about any actual or                    you do not make your Minimum Payment (including the one
+suspected loss, theft or unauthorized use of your                     due in the same Statement Period in which an Installment
+Card, Card Information or Personal Authentication                     Plan is created) by the Payment Due Date and you have not
+Information. You can contact us by calling our 24-hour toll-          paid it by your New Statement Date, all of your Installment
+free number: 1-800 ROYAL® 1-2 (1-800-769-2512). If                    Plans will be cancelled. Any Unpaid Plan Principal will be
+you are outside North America, you can call us collect at             subject to the interest rate applicable to regular Purchases.
+1-514-392-9167 (this may require operator assistance).                See the section titled “Determination of Interest” for more
+You will not be liable for any unauthorized use after we              information on interest charges for Installment Plans.
+receive your report. We can also block use of your Card
+                                                                      In addition – If you do not make your Minimum Payment by
+without telling you if we suspect unauthorized or fraudulent
+                                                                      the Payment Due Date and you have not paid it by your New
+use of your Card.
+                                                                      Statement Date two (or more) times in any 12-month period,
+6. Making Payments                                                    we will increase your annual interest rates on Purchases and
+You can make payments on your Account at any time.                    Cash Advances as set out in the Disclosure. The increased
+However, each month you must pay at least the Minimum                 rates will apply to new Transactions posted to your Account
+Payment due as set out on your Account statement. If your             and to all remaining balances (except interest charges). You
+Payment Due Date falls on a holiday or on a weekend,                  will continue to pay the higher rate until such time as you
+we will extend the Payment Due Date to the following                  have paid your Minimum Payment by your New Statement
+business day. Even when normal postal or online services              Date for 12 consecutive months thereafter. The increase will
+are disrupted, you must continue to make your payments.               take effect beginning on the first day of the next Statement
+It is your responsibility to select a payment method which            Period after the missed payment that caused the increase in
+results in your payment being received and processed by               your annual interest rates.
+us on or before the Payment Due Date.                                 If you do not make the Minimum Payment by the Payment
+Payments made through Digital Banking or RBC                          Due Date or if you do not comply with other terms of the
+telephone banking, or at an RBC branch or RBC ATM in                  Agreement, then in addition to our other rights in the
+Canada: If you pay by 6:00 p.m. local time (in Canada)                Agreement, we can deduct amounts owing on your Account
+on a business day, we usually credit the payment to your              from any other account you have with us and use those
+Account and adjust the available credit on the same day.              funds to pay the amount you owe on your Account, without
+However, the payment may not appear on your Account                   telling you in advance.
+activity until one to three days after processing.                    We may choose to not take away the benefit of an
+Pre-Authorized Debits: You can ask us to process payments             introductory interest rate, promotional interest rate or
+on your Payment Due Date each month as a pre-authorized               Installment Plan or not to increase your interest rates as set
+debit (“PAD”) from a deposit account in Canada in Canadian            out above. Our decision to do so may depend upon, among
+dollars (or U.S. dollars for a U.S. dollar Card) with us or another   other things, our assessment of your financial situation and
+financial institution that you designate for that purpose. PADs       your Account in accordance with our credit risk policies.
+                                                                                               RBC Royal Bank Credit Card Agreement | 5
+
+From time to time, we may waive the requirement that               order: (i) to amounts that have not yet appeared on your
+you make a Minimum Payment. In that case, interest will            Account statement in the same manner as set out above,
+continue to be charged at the rates set out on your Account        and (ii) to any Installments Not Yet Due (if you have
+statement. Any waiver will not affect our right to require         Installment Plans), in the same manner as set out above.
+that you make your Minimum Payment at another time.              9. Your Credit Limit
+Refunds or credits from merchants are not treated as             The Disclosure shows your initial Credit Limit. Your
+payments and are not applied to your Minimum Payment.            Account statement shows your current Credit Limit as well
+8. Applying Your Payments                                        as your available credit.
+(i) If any of you reside in Quebec –                             We may reduce your Credit Limit, without prior notice,
+If you do not have an Installment Plan, we will apply            where appropriate, including if you consistently make late
+your payments as follows:                                        payments – or make no payments at all – or where there is
+                                                                 a risk of loss to us, including a deterioration due to credit
+◼ When we receive a payment: We apply the payment first
+                                                                 quality. From time to time, as part of the administration of
+   to your New Balance, starting with amounts bearing the
+   highest interest rate, then to other amounts in decreasing    your account, we may ask if you want to change the Credit
+   order of interest rate.                                       Limit. We will not increase your Credit Limit without your
+                                                                 express consent to do so. You may also ask us at any time
+◼ If you pay more than your New Balance: We apply the            to review the eligibility for an increase to your Credit Limit.
+   payment in excess of your New Balance to amounts that
+   have not yet appeared on your Account statement, starting     We may from time to time allow the amount you owe us
+   with amounts bearing the highest interest rate, then to       to exceed your Credit Limit by authorizing Transactions in
+   other amounts in decreasing order of interest rate.           excess of your Credit Limit. If we allow your Total Debt to
+                                                                 exceed your Credit Limit at any time during your Statement
+If you have an Installment Plan, we will apply your              Period, you must, other than if any of you reside in Quebec,
+payments as follows:                                             pay an overlimit fee as set out in the Disclosure. The overlimit
+◼ When we receive payment: We apply the payment first            fee may not apply in some circumstances as set out in the
+   to your Minimum Payment minus your Total Monthly Plan         Disclosure. We may, at any time, decline any Transaction
+   Payments (“Designated Amount”), starting with amounts         that would cause your Total Debt to exceed your Credit Limit
+   bearing the highest interest rate, then to other amounts      (even if we previously allowed you to do so).
+   in decreasing order of interest rate.
+                                                                 10. Determination of Interest and Grace Period
+◼ If you pay more than your Designated Amount: We
+   apply the payment in excess of your Designated Amount         Purchases and Interest-Free Grace Period: Your new
+   to your Total Monthly Plan Payment starting with the          Purchases appear in the “Activity Description” of that
+   Installment Plans bearing the highest interest rate,          month’s Account statement. The interest-free Grace
+   then to other Installment Plans , starting with amounts       Period shown in the Disclosure is the number of days
+   bearing the highest interest rate, then to other amounts      you have to pay your New Balance in full on or before
+   in decreasing order of interest rate.                         the Payment Due Date for that statement to avoid paying
+                                                                 interest on new Purchases (except those converted to
+◼ If you pay more than your Minimum Payment: We apply
+   the payment in excess of your Minimum Payment to the          Installment Plans) and fees that appear on your monthly
+   remainder of your New Balance, starting with amounts          Account statement for the first time.
+   bearing the highest interest rate, then to other amounts      Otherwise, you must pay interest on each new Purchase
+   in decreasing order of interest rate.                         retroactively from the Transaction date until we process
+◼ If you pay more than your New Balance. We apply any            your payment in full for those Purchases, or until the day
+   payment in excess of your New Balance in the following        before you convert your new Purchase to an Installment
+   order: (i) to amounts that have not yet appeared on your      Plan, at the interest rate applicable to regular Purchases.
+   Account statement starting with amounts bearing the           After you convert your Purchase to an Installment Plan,
+   highest interest rate, then to other amounts in decreasing    your Installment Plan terms, including any Installment
+   order of interest rate, and (ii) to any Installments Not      Plan interest, will apply. For details on how interest is
+   Yet Due starting with the Installment Plans bearing the       determined for Installment Plans see this section under
+   highest interest rate, then to other Installment Plans in     the heading “Installment Plans”.
+   decreasing order of interest rate.
+                                                                 We will continue to charge interest on the unpaid portion
+(ii) Otherwise –                                                 of those new Purchases until the next time you pay the
+We will apply your payments as follows:                          New Balance in full on or before its Payment Due Date.
+◼ When we receive a payment: We apply the payment first          Interest related to your Purchases could appear on the first
+   to the Minimum Payment in the following order: (i) any        statement you receive after we process that payment. This
+   Total Monthly Plan Payments; (ii) any interest (excluding     is interest that was not included in the New Balance you
+   interest on Installment Plans); (iii) any fees; and (iv)      paid in full because it accrued between the date the monthly
+   to your New Balance, generally starting with amounts          Account statement which showed that New Balance was
+   bearing the lowest interest rates before amounts bearing      prepared and the date you made your payment.
+   higher interest rates.                                        Cash Advances: Cash Advances are treated differently
+◼ If you pay more than your Minimum Payment: We apply            from Purchases and never benefit from an interest-free
+   the payment in excess of the Minimum Payment to the           Grace Period. Interest is always charged on Cash Advances
+   remainder of your New Balance. If the different amounts       from the day the Cash Advance is made.
+   that make up your New Balance are subject to different
+   interest rates, we will allocate your excess payment in the   Installment Plans: If you convert your Purchase to an
+   same proportion as each amount bears to the remainder         Installment Plan, your Installment Plan terms, including
+   of your New Balance.                                          any Installment Plan interest, will apply. For Purchases
+                                                                 converted to Installment Plans, interest is not included
+◼ If you pay more than your New Balance: We apply any            on your first Account statement after you convert the
+   payment in excess of the New Balance in the following         Purchase. Interest for the first and second Statement
+6 | RBC Royal Bank Credit Card Agreement
+
+Periods will appear on your second Account statement,           introductory interest rate, promotional interest rates and/
+unless stated otherwise in the Agreement.                       or Installment Plan interest rates.
+If you have an Installment Plan that is cancelled for any       12. Annual Interest Rates and Annual Fees
+reason on or before the Payment Due Date for your first         Your Disclosure shows your initial annual interest rates and
+Total Monthly Plan Payment, the Unpaid Plan Principal for       annual fees. Those rates and fees may change as set out
+the cancelled plan (in this case, your installed purchase       in the Agreement. Your current Account statement shows
+amount) will be subject to the interest rate applicable to      your current annual interest rates and annual fees.
+regular Purchases beginning on the day of the Purchase.
+However, we will waive any interest on the Unpaid Plan          Current standard interest rates and annual fees for all
+Principal for the cancelled plan beginning on the day your      card types are available on the applicable product page at
+plan is created until the day the cancellation is processed     rbcroyalbank.com/credit-cards.
+(which, for a missed payment, is the last day of the            Your current annual interest rates and annual fees may be
+Statement Period).                                              different from those shown in the Disclosure, as amended
+If you have an Installment Plan that is cancelled for           pursuant to the Agreement, and the standard rates and
+any reason after the Payment Due Date for your first            fees shown in the link above if the terms and conditions
+Total Monthly Plan Payment, the Unpaid Plan Principal           for (i) other banking and related services you have with us
+for the cancelled plan will be subject to the interest rate     provide otherwise, or (ii) any promotion or program you
+applicable to regular Purchases beginning on the first          may be participating in provides otherwise.
+day of the Statement Period in which the cancellation           You authorize us to charge your Account the interest rates
+is processed. However, we will waive any interest on the        and fees shown in the Disclosure, as amended pursuant to
+Unpaid Plan Principal for the cancelled plan beginning          the Agreement, and any other fees that may apply, such
+on the first day of the Statement Period in which the           as fees for a promotional offer, or optional features that
+cancellation is processed until the day the cancellation is     you accept. We reserve the right to waive any fees, at our
+processed (which, for a missed payment, is the last day of      choice. Any waiver will not affect our right to require that
+the Statement Period).                                          you pay any fees at another time.
+After the cancellation is processed, in the case where the      13. Special Offers (Introductory and Promotional
+New Balance was paid in full by the Payment Due Date that       Interest Rates)
+was due in the Statement Period in which the cancellation       From time to time, we may make special time-limited
+is processed, then:                                             introductory or promotional interest rate offers to you on
+◼ If you pay the New Balance in full by the Payment Due         new qualifying Transactions, such as balance transfers,
+  Date that was due in the Statement Period following           Cash Advances, and Purchases. If we make a special offer
+  cancellation, then you will not be charged interest on the    available to you, we will explain its scope and duration and
+  Unpaid Plan Principal.                                        any additional terms that apply to it. If you accept an offer
+◼ If you do not pay the New Balance in full by the Payment      by taking advantage of it, you will be bound by the offer
+  Due Date that was due in the Statement Period following       terms as well as the Agreement. When a special offer ends,
+  cancellation, then we will waive interest on the Unpaid       the Agreement will continue to apply to any Transactions
+  Plan Principal beginning on the day after the cancellation    made as part of the offer. Your Account statement will set
+  is processed until the last day of the Statement Period in    out any introductory and/or promotional interest rates that
+  which the cancellation is processed.                          apply and when those rates expire.
+Fees and Interest: Fees are treated in the same manner          14. Avion Rewards Program
+as Purchases for the purpose of charging interest. The          Many of our Cards allow you to earn Avion points, which can
+Transaction date for a fee is the date that the fee is posted   be redeemed for merchandise, travel and other rewards.
+to your Account. We do not charge interest on interest.         If you have this type of Card, the Avion Rewards Terms
+Credit Balances: We do not pay interest if your Account         and Conditions set out the terms of your participation in
+has a credit balance for any reason.                            the Avion Rewards program. To participate in the Avion
+                                                                Rewards program and start earning Avion points, you need
+11. Interest Calculation                                        to activate and sign your Card, and/or use your Card or
+The amount of interest we charge you on each Account            Account number. As soon as you or any Authorized User
+statement is calculated as follows:                             on the Account uses their Card or Account number, it
+◼ We add the amount you owe each day, and divide that           means that you have read the Avion Rewards Terms and
+  total by the number of days in the Statement Period. This     Conditions, and you understand and agree with everything
+  is your average daily balance.                                provided therein.
+◼ We multiply the average daily balance by the applicable       The Avion Rewards Terms and Conditions are available for
+  daily interest rate(s) (obtained by taking the annual         your review at avionrewards.com/termsandconditions. If
+  interest rate(s) and dividing it by the number of days in     you would like a paper copy, please let us know. Vous pouvez
+  the year). We then multiply this value by the total number    consulter les conditions du programme Avion Récompenses
+  of days in the Statement Period to determine the interest     au avionrecompenses.com/conditionsduprogramme. Si vous
+  we charge you. Where you have an Installment Plan, we         désirez une copie imprimée, veuillez nous en faire part.
+  use the total principal amount of your Installment Plan
+  still outstanding as the amount that you owe each day to      15. RBC Cash Back Program
+  calculate your average daily balance.                         Some of our Cards allow you to earn back a certain
+When there is more than one applicable interest rate, we        percentage of the total amount of eligible net Purchases
+calculate your interest based on the average daily balance      charged to your Account annually, as a credit to your
+for each rate.                                                  Account. If you have this type of Card, the RBC Cash Back
+                                                                Program Terms and Conditions set out the terms of your
+Your Account statement will show your New Balance, Total        participation in the RBC Cash Back Program, including
+Account Balance, Payment Due Date, transaction and              how cash back credits are calculated and credited. To
+posting dates, and interest rates, including any applicable     participate in the RBC Cash Back Program and start earning
+                                                                                                RBC Royal Bank Credit Card Agreement | 7
+
+cash back credits, you need to activate and sign your Card,        your Account, interest will also be charged on the full value
+and/or use your Card or Account number. As soon as you             of your foreign Purchases, as determined by our exchange
+or any Authorized User on the Account uses their Card or           rate. For U.S. dollar Visa Gold Cardholders, Transactions are
+Account number, it means that you have read the RBC Cash           shown in U.S. dollars, and the same principles will apply if
+Back Program Terms and Conditions, and you understand              an amount is charged in a currency other than U.S. dollars.
+and agree with everything provided therein.                        If you have any questions, please call us toll-free at 1-800
+The RBC Cash Back Program Terms and Conditions are                 ROYAL® 1-2 (1-800-769-2512).
+available for your review at rbc.com/cashbackterms. If you         19. Refunds
+would like a paper copy, please let us know. Vous pouvez           If a store or merchant agrees to refund all or part of a
+consulter les conditions du programme Remise en argent             Transaction, we will credit your Account after we receive
+RBC au rbc.com/conditionsremiseenargent. Si vous désirez           and process the credit from the merchant. However, if
+une copie imprimée, veuillez nous en faire part.                   any interest has been charged as a result of the original
+16. Co-Branded Credit Cards                                        Transaction, we will not refund the interest. If you use
+Co-Branded Credit Cards allow eligible cardholders to earn         your Card or Account number for a Transaction in a
+loyalty rewards, such as points, miles or reward dollars of        foreign currency, and the merchant gives you a refund,
+other selected companies that are not affiliated with us.          the two Transactions (the charge and the credit) will
+These companies do not act on our behalf. They are solely          not exactly balance because of the exchange rate and
+responsible for the services and benefits offered through          currency fluctuations. If a merchant processes a refund
+their loyalty programs as well as the administration of            to a deactivated Card, please allow additional time for the
+such programs, including how to earn and redeem partner            Transaction to appear on your Account statement.
+loyalty rewards, and any changes to or termination of such         20. Recurring Payments
+programs. We are not responsible for any loss or damages           In this section, “you” and “your” means you and each
+suffered as a result of your participation in such loyalty         Authorized User. You are responsible for any recurring
+programs. These loyalty programs are subject to terms              payments you have authorized merchants to charge to
+and conditions that are separate and distinct from the             the Account, even after the Agreement is cancelled. If we
+Agreement.                                                         reissue or replace your Card and you have set up recurring
+17. Installment Plan Program                                       payments, it is your responsibility to notify the merchant
+Installment Plans allow you to pay for eligible purchases          of your new Card number and/or expiry date. However, we
+in monthly installment payments, on agreed terms. The              may provide merchants with your new Card number and
+applicable interest rate, any fees and the repayment period        expiry date and you authorize us to do so.
+will be presented to you at the time you set up your plan.         If you wish to discontinue any recurring payments, you must
+Purchases converted to Installment Plans continue to be            contact the merchant and then check the Account statements
+counted towards your available Credit Limit.                       to ensure the payments have stopped. If they have not
+We may cancel your Installment Plan(s) in certain                  stopped, we may be able to assist if you can provide us with a
+circumstances, as detailed in your Installment Plan terms,         copy of the written request you made to the merchant.
+including if you change your Card to an ineligible card type, if   21. Problems with a Purchase
+you ask us to assist you in disputing the Purchase converted       If you have problems with a Purchase charged to your
+to an Installment Plan, or your Account is closed for any          Account, you must pay the amount owing on your Account
+reason. You cannot make any changes to your Installment            and settle the problem directly with the store or merchant.
+Plan once you have converted an eligible Purchase;                 In some circumstances, we may be able to provide
+however, you may choose to cancel your Installment Plan            assistance in resolving disputed transactions. Please
+at any time. If your Installment Plan is cancelled, interest       be advised that certain time limits and other conditions
+on your Installments Not Yet Due will be determined as set         may apply. To initiate a dispute, use RBC Digital Banking
+out in the section titled “Determination of Interest” above.       or contact us toll-free during regular business hours at
+If you are eligible for an Installment Plan, we will explain its   1-800 ROYAL® 1-2 (1-800-769-2512).
+scope and duration and any additional terms that apply to          22. Authorized Users
+it. If you set up an Installment Plan, you will be bound by the
+Agreement and the additional terms. Your monthly Account           You are responsible for all amounts owing on your
+statement will set out the details of any Installment Plan(s)      Account, including those incurred by Authorized Users. If
+you are participating in.                                          an Authorized User is responsible to you for any amounts,
+                                                                   you will need to make your own arrangements with that
+18. Foreign Currency Conversion                                    Authorized User for repayment. You can add or remove
+The exchange rate shown on your Account statement, to              Authorized Users by contacting us, though we may limit the
+six decimal places, is calculated by dividing the converted        number of Authorized Users on your Account.
+Canadian dollar (CAD) amount, rounded to the nearest               Authorized Users have the same ability to charge
+cent, by the Transaction currency amount. It may differ            Transactions to your Account as you do. However, an
+from the original benchmark rate because of this rounding.         Authorized User is not entering into a credit relationship
+The CAD amount charged to your account is a percentage             with us and is not responsible for paying the Total Debt. It
+(as set out in the Disclosure) over the benchmark rate.            is your responsibility to ensure that each Authorized User
+Some foreign currency Transactions are converted directly          receives a copy of the Agreement and any replacements or
+to CAD, while others may be converted first to U.S. dollars,       amendments, as well as any notices that affect the use of
+then to CAD. In either case, the benchmark rate will be the        a Card or your Account. You are responsible for ensuring
+actual exchange rate applied at the time of the conversion,        that all Authorized Users on your Account comply with
+and is generally set daily. The original benchmark rate at the     the applicable terms and conditions of the Agreement.
+time a Transaction was converted may be obtained at visa.
+com/exchange, if set by Visa, or mastercard.ca/currency-           We may provide Authorized Users with access to information
+converter, if set by Mastercard. If you are paying interest on     about their Transactions on your Account, the Credit Limit
+8 | RBC Royal Bank Credit Card Agreement
+
+(including any Card limit) and the amount of credit available     27. Alerts
+to them on your Account.                                          If you have Digital Banking or have provided us with your
+23. Obligations as an Authorized User                             email address or mobile telephone number, we will send
+                                                                  you an electronic alert if the available credit on your
+By signing, activating or using the Card issued in their
+                                                                  Account is less than $100 or such other amount that you
+name, each Authorized User confirms that they have
+                                                                  have communicated to us. Through Digital Banking you can
+received and agree to comply with the terms and
+                                                                  change the amount that triggers an alert or choose to not
+conditions of the Agreement, except that an Authorized
+                                                                  have your email address or mobile telephone number used
+User is not responsible for paying the Total Debt and is
+                                                                  to receive alerts by opting out of this service.
+not bound by the provisions in the Agreement relating to
+the repayment of any such amounts. Without limiting the           28. Co-Applicant Authority and Disclosure Options
+general obligations of an Authorized User, the Authorized         If there is more than one of you, then each of you
+User agrees, among other things, that (i) the Card is issued      acknowledges that we may choose to consider each of you
+to them for their exclusive use and will not be used nor will     individually as having the authority to act for each other
+their use be directed by any other person; and (ii) to permit     and receive documents on behalf of each other. This means
+the collection, use and disclosure of personal information        that we may take instructions from any one of you.
+as set out in the section titled “Privacy: Collection, Use, and
+Disclosure of Personal Information”. For purposes of that         Any one of you may request to switch the Cards on your
+section, all references to “you” and “your” refer to you and      Account to a different card type (which may have different
+each Authorized User.                                             interest rates, fees and benefits). If we allow the switch, we
+                                                                  will transfer your Total Debt to the new Account and send a
+24. Assignment of Our Rights                                      replacement Card to each of you (and any Authorized Users
+We may, at any time, sell, transfer or assign any or all of       on the Account). The new Account and those replacement
+our rights, benefits and obligations under the Agreement to       Cards will continue to be governed by the terms set out
+someone else (an assignee) without telling you or asking for      in the Agreement, unless otherwise indicated by us. The
+permission. In connection with any transaction or potential       interest rates and fees for the new card type will take effect
+transaction, we may share information concerning you, any         on the first day of the Statement Period and be reflected
+Authorized Users and your Account with any assignee or            on the first monthly Account statement issued after the
+prospective assignee. In any such case, we will ensure that       switch.
+they are bound to respect your privacy rights in the same         We are required to provide you with certain cost of
+way that we are.                                                  borrowing disclosure documents (for example, the
+25. Your Monthly Account Statements                               Disclosure and your Account statements). If there is more
+Each month, we will provide you with an Account statement.        than one of you, we will send each of you your own separate
+However, we will not provide an Account statement if              copy of these documents to the addresses that appear
+there has been no activity on the Account that month and          in our records, unless both of you consent to receiving
+nothing is owing. We will prepare your Account statement          joint disclosure. Joint disclosure means these documents
+at approximately the same time each month. If the date on         will be sent to one address you jointly designate. Your
+which we would ordinarily prepare your Account statement          choice will continue to apply even after the reissuance or
+falls on a date that we do not process statements (for            replacement of any Card(s), a change to a different card
+example, weekends and certain holidays), we will prepare          type, or any amendment to the Agreement. If you chose
+your Account statement on our next statement processing           joint disclosure, it is the responsibility of the person
+day. Your Payment Due Date will be adjusted accordingly.          designated to receive the disclosure to provide a copy to
+                                                                  each of you. You may change your disclosure preference at
+It is up to you to review your Account statement and check all    any time. You can do this by visiting any branch or by calling
+Transactions. If you think there is an error on your statement,   us at 1-800-769-2512.
+you must contact us. If you do not contact us within 30
+days after the last day of the relevant Statement Period,         29. Your Address and Tell Us If You Move
+your Account statement and our records will be considered         For the purpose of the Agreement, your address is the
+accurate, and you may not later make a claim against us.          address that you have provided to us and is set out in the
+However, we reserve the right to make adjustments and             Welcome Letter, that you have updated from time to time,
+correct errors at any time and for any reason.                    and that we have in our records.
+26. Electronic Communications                                     Certain terms of the Agreement apply to you and to your
+With your consent, we may provide Account statements,             Account based on the province or territory in which you
+the Agreement, and any other document relating to your            reside, which we determine by the information you provide
+Account to you electronically, including through Digital          to us. We rely on you to inform us immediately if you change
+Banking or to an email address that you provide us for            your address so that we can administer your Account and
+this purpose. For legal purposes, documents sent to you           communicate with you accurately.
+electronically will be considered to be “in writing” and to       30. Amending the Agreement
+have been signed and/or delivered by us.                          We may replace the Agreement with another agreement or
+In order to communicate with us by electronic means, you          change the terms of the Agreement, at any time, including
+may be instructed to comply with certain security protocols       changes to the information in the Disclosure and changes
+established by us from time to time. In addition, you must        to provisions relating to: what the Agreement covers;
+take all reasonable steps to prevent unauthorized access          defined terms; the rights and duties associated with your
+to your Account statements and any other documents                or an Authorized User’s use of your Account and Card and
+exchanged between us electronically. We treat any                 responsibility for amounts owing; security features and
+electronically authenticated document that we receive             unauthorized use of your Card; the Credit Limit (subject to the
+from you, or which appears to have been sent by you, as           section titled “Your Credit Limit”); Cash Advances; Purchases;
+authorized and binding on you.                                    Grace Period; interest and fees; payments (including Minimum
+                                                                  Payments) and application of payments; card privileges,
+                                                                                               RBC Royal Bank Credit Card Agreement | 9
+
+features, programs and offers; Authorized Users; foreign          If you do not make your Minimum Payment as provided
+currency conversion; disputes; communications; language;          for under the Agreement, if you do not comply with any
+Account statements; cancellation; amendment; interpretation       other terms of the Agreement or if the Agreement has been
+and enforcement of the Agreement; the assignment of our           cancelled, we may take any or all of the following steps:
+rights; limitation of liability; complaints; privacy; language    ◼ subject to applicable law, require immediate repayment
+required by law; Co-Applicant’s authority and disclosure             of all amounts owing on your Account, regardless of
+options; and changes in our internal processes.                      whether they are due and payable
+If required by law or if any of you reside in Quebec, if we       ◼ without notifying you, deduct amounts from any other
+make any changes to the Agreement (i) we will provide you            account you have with us and use such funds to pay the
+with a written notice drawn up clearly and legibly, at least         amount owing on your Account
+thirty (30) days before the changes take effect; and (ii) the
+                                                                  ◼ pursue our remedies at law and exercise any other rights
+notice we provide will set out the new section(s) only, or the
+                                                                     we have under the Agreement.
+amended section(s) and the section(s) as it (they) formerly
+read, the effective date of the changes and, if applicable,       In addition, if we use a collection agency or a law firm to
+your rights set forth below. The changes will take effect on      collect or attempt to collect amounts owed by you to us,
+the date indicated in the notice.                                 unless any of you reside in Quebec, you must pay all of our
+                                                                  expenses, including legal fees on a solicitor and client basis.
+If the changes increase your obligations or reduce our
+obligations, you may refuse the changes, cancel the               Quebec residents only – Clause required under the
+Agreement and request to close your Account, without              Consumer Protection Act
+additional cost, penalty or cancellation indemnity by             In the context of this section, you should be informed of the
+notifying us no later than thirty (30) days after the changes     following:
+come into effect (or any longer cancellation period set out
+in the notice). You can notify us of the cancellation at the      (Clause of forfeiture of benefit of the term)
+address in the section below titled “How to Contact Us”. If       Before availing himself of this clause, the merchant must
+you cancel the Agreement, you are still required to repay         forward the consumer a notice in writing and unless he is
+the Total Debt. Unless you exercise your right to refuse          exempted in accordance with section 69 of the General
+the changes (where applicable), if any Card is used or you        Regulation, he must forward him a statement of account.
+maintain a balance on your Account after the changes are
+                                                                  Within 30 days following the receipt by the consumer
+effective, it means you have accepted the changes.
+                                                                  of the notice and, where necessary, of the statement of
+The terms and conditions for the Avion Rewards program            account, the consumer may: (a) either remedy the fact
+and the RBC Cash Back Program explain how we will make            that he is in default; (b) or present an application to
+changes to those terms and conditions.                            the court to have the terms and conditions of payment
+31. Interpreting and Enforcing the Agreement                      prescribed in this contract changed.
+The Agreement will be interpreted in accordance with the          It is in the consumer’s interest to refer to sections 104
+applicable laws of the province or territory in which you         to 110 of the Consumer Protection Act (chapter P-40.1)
+reside (or the applicable laws of Ontario if you reside outside   as well as to section 69 of the General Regulation made
+Canada) and the applicable laws of Canada. In the event           under that Act and, where necessary, to communicate
+of a dispute, you agree that the courts in such province or       with the Office de la protection du consommateur.
+territory shall be competent to hear such dispute and you         34. How to Contact Us
+agree to be bound by any judgment of that court.
+                                                                  If you need help or have questions about your Account,
+32. Limitations on Our Liability                                  please call us toll-free at 1-800 ROYAL® 1-2 (1-800-
+We will not be liable for any damages (including special,         769-2512) during regular business hours, write to us at
+indirect or consequential damages) that may result if, for        PO BOX 4047, STN A, TORONTO ON M5W 1L5, visit us
+any reason, you or any Authorized User is unable to use           at any branch during business hours or contact us via
+their Card, any Card is not accepted or you are unable to         Digital Banking.
+access your Account.                                              35. Complaints
+33. Cancelling the Agreement or any Card                          If you have a complaint, you may call us at 1-800-769-
+We own all Cards issued on your Account. You cannot               2512 or visit your local branch. Our complaint resolution
+transfer Cards to anyone else. You must return to us or           process is explained in our brochure “How to Make a
+securely destroy all Cards issued on your Account if we tell      Complaint”. You may obtain a copy of this brochure at
+you to do so.                                                     any of our branches, by calling the toll-free number shown
+                                                                  above, or online at www.rbc.com/customercare.
+We have the right to cancel the Agreement and/or any Card
+issued on your Account if you do not comply with the terms        36. Language (Quebec residents only) /
+of the Agreement or, except if you reside in Quebec, for any      Langue (Résidents du Québec seulement)
+other reason, at any time, without telling you in advance.        You are receiving the Agreement in English because you
+You may also cancel the Agreement by telling us. We may           completed the application for your Card in English, but
+require that your cancellation be done in writing. The            you acknowledge that you were offered the choice to
+Agreement will remain in effect until you pay us the Total        enter into the Agreement in English or French and were
+Debt in full.                                                     given access to the French version. Therefore, you agree
+If we or you cancel the Agreement, you will remain responsible    that the Agreement and any document related to it will be
+for all amounts owing on your Account and you and any             in English only.
+additional cardholders must immediately stop using all            Vous recevez la convention en anglais car vous avez
+Cards issued on the Account and securely destroy or               complété votre demande de carte de crédit en anglais
+return them to us.                                                mais vous reconnaissez qu'on vous a offert le choix
+                                                                  de conclure la convention en français ou en anglais et
+10 | RBC Royal Bank Credit Card Agreement
+
+qu’on vous a donné accès à la version française. Par
+conséquent, vous acceptez que la convention et tous les
+documents qui s'y rattachent, y compris les avis, soient
+en anglais seulement
+37. Quebec residents only – Clause required under the
+Consumer Protection Act
+(Open credit contract for the use of a credit card)
+(1) If the consumer uses all or part of the credit extended to
+make full or partial payment for the purchase or the lease
+of goods or for a service, the consumer may, if the open
+credit contract was entered into on the making of and in
+relation to the sale, lease or service contract, and if the
+merchant and the open credit merchant collaborated with
+a view to granting credit, plead against the lender any
+ground of defence urgeable against the merchant who is
+the vendor, lessor, contractor or service provider.
+The consumer may also, in the circumstances described
+in the first paragraph, exercise against the open credit
+merchant, or against the merchant’s assignee, any right
+exercisable against the merchant who is the vendor,
+lessor, contractor or service provider if that merchant is
+no longer active or has no assets in Québec, is insolvent
+or is declared bankrupt. The open credit merchant or
+the merchant’s assignee is then responsible for the
+performance of the obligations of the merchant who is
+the vendor, lessor, contractor or service provider up to the
+amount of, as the case may be, the debt owed to the open
+credit merchant at the time the contract is entered into,
+the debt owed to the assignee at the time it was assigned
+to him or the payment the open credit merchant received
+if he assigned the debt.
+(2) The consumer is not liable for debts resulting from
+the use of a credit card by a third person after the card
+issuer has been notified, by any means, of the loss, theft
+or fraudulent use of the card or of any other use of the
+card not authorized by the consumer. Even if no notice
+was given, consumer liability for the unauthorized use of
+a credit card is limited to $50. The consumer is held liable
+for the losses incurred by the card issuer if the latter proves
+that the consumer committed a gross fault as regards the
+protection of the related personal identification number.
+(3) Without delay at the end of each period, the merchant
+must send the consumer a statement of account. The
+merchant is not required to send a statement of account
+to the consumer at the end of any period if there have
+been no advances or payments during the period and the
+outstanding balance at the end of the period is zero.
+(4) Until the consumer receives a statement of account
+at his address or technological address if expressly
+authorized by the consumer, the merchant must not claim
+credit charges on the unpaid balance, except as regards
+money advances.
+It is in the consumer’s interest to refer to sections
+103.1, 123, 123.1, 126, 126.2 and 127 of the Consumer
+Protection Act (chapter P-40.1) and, if further information
+is necessary, to contact the Office de la protection du
+consommateur.
+                                                                                                  RBC Royal Bank Credit Card Agreement | 11
+
+38. Privacy: Collection, Use, and Disclosure of                     providers, or regulatory or governmental bodies to prevent,
+Personal Information                                                detect or suppress financial abuse, fraud or other criminal
+Collecting Your Personal Information                                activity, protect our assets and interests, defend or settle
+                                                                    claims, manage risks and resolve disputes.
+We collect financial and other information about you from
+time to time such as: information establishing your identity        We share this information with the operators and participants
+(for example: name, address, phone number, date of birth,           of payment networks to process payments and other
+etc.) and your personal background; information about your          Transactions, manage risks, detect and prevent fraud, maintain
+Transactions or other dealings with and through us; information     up to date records, resolve disputes and administer loyalty
+you provide in an application for any of our products and           programs, promotional activities or other activities related to
+services; information about your use of our products and            your Card or Account.
+services; and information about financial behaviour such as         We share your credit, financial and other related information
+your payment history and credit worthiness.                         with credit reporting agencies for the purposes of maintaining
+We collect and confirm this information during the course of        the accuracy and integrity of the credit reporting system. Credit
+our relationship. We obtain this information from a variety of      reporting agencies may share this information with others.
+sources, including from you; from your use of our products and      We share this information with your consent or where required
+services; from service arrangements you make with or through        in order to facilitate the provision or administration of a
+us; from credit reporting agencies, other financial or lending      product or service that you have requested.
+institutions, or insurers; from registries; from fraud detection
+and prevention agencies, service providers, or regulatory or        We collect and share this information with RBC companies
+governmental bodies; from references you provide to us; and         (i) to manage our risks and operations and those of RBC
+from other sources, as is necessary for the provision of our        companies, (ii) to comply with valid requests for information
+products and services.                                              about you from regulators, government agencies, public bodies
+                                                                    or other entities who have a right to issue such requests, and
+You acknowledge receipt of notice that from time to time            (iii) to let RBC companies know your choices under “Other
+reports about you may be obtained by us from credit                 Uses and Disclosures of Your Personal Information” below for
+reporting agencies.                                                 the purpose of knowing and honouring your choices.
+Using Your Personal Information                                     We share this information where permitted or required by law,
+This information may be used from time to time for the following    such as to comply with valid requests for information about
+purposes: to verify your identity and investigate your personal     you from regulators, government agencies, public bodies or
+background; to open and operate your account(s) and provide         other entities who have a right to issue such requests, or to
+you with products and services you may request; to maintain         collect a debt owed to us. We may share this information in
+up to date records; to manage our risks and operations, and         connection with the sale of all or part of our business or assets.
+detect and prevent fraud or suppress financial abuse; to            If we have your social insurance number, we may use it
+better understand your financial situation; to determine your       for tax related purposes if you hold a product generating
+eligibility for products, services, programs and promotions;        income and share it with the appropriate government
+to manage and administer loyalty programs and promotions;           agencies, and we may also share it with credit reporting
+to help us better understand the current and future needs of        agencies as an aid to identify you.
+our clients; to communicate to you any benefit, feature and
+                                                                    Other Uses and Disclosures of Your Personal Information
+other information about products and services you have with
+us; to facilitate the operation of payment networks including       We may use and disclose this information to promote our
+to process transactions and present Installment Plan payment        products and services, and promote products and services
+options, and to resolve disputes; to help us better manage our      of RBC companies or third parties we select, which may be of
+business and your relationship with us; to create aggregated        interest to you. We may communicate with you through various
+and anonymous information, statistics, and reports and to           channels using the contact information you have provided. We
+generate data insights, analysis, and predictive models; and        may also, where not prohibited by law, share this information
+as required or permitted by law.                                    with RBC companies for the purpose of referring you to them
+                                                                    or promoting to you products and services which may be of
+We may also use this information as described in “Other Uses
+                                                                    interest to you. We and RBC companies may communicate
+and Disclosures of Your Personal Information” below. We may use
+                                                                    with you through various channels using the contact
+automated processing to make decisions about you, including
+                                                                    information you have provided. You acknowledge that as a
+credit and loan adjudication, where applicable.
+                                                                    result of such sharing they may advise us of those products
+Disclosing Your Personal Information                                or services provided. If you also deal with RBC companies, we
+We make this information available to our employees, agents         may, where not prohibited by law, consolidate this information
+and service providers, who require access for the purposes          with information they have about you to allow us and any of
+described above. Our employees, agents and service providers        them to manage your relationship with RBC companies and
+are required to maintain the confidentiality of this information.   our business.
+In the event our service provider is located outside Canada,        You understand that we and RBC companies are separate,
+the service provider is bound by, and this information may          affiliated corporations. RBC companies include our affiliates
+be disclosed in accordance with, the laws of the jurisdiction       which are engaged in the business of providing any one or
+in which the service provider is located. Your personal             more of the following services to the public: deposits, loans
+information may be transmitted through, stored, or processed        and other personal financial services; credit, charge and
+in countries or provinces other than your home jurisdiction,        payment card services; trust and custodial services; securities
+in which case the information is bound by the laws of those         and brokerage services; and insurance services.
+jurisdictions and may be disclosed in accordance with               You may choose not to have this information shared or used
+those laws. We will take measures to protect your personal          for these other purposes described above under “Other Uses
+information with appropriate contract clauses or other              and Disclosures of Your Personal Information” by contacting
+applicable safeguards.                                              us as set out below. In this event, (i) you will not be refused
+We may share this information with other organizations              credit or other services just for making this choice; and
+(such as other financial or lending institutions, or insurance      (ii) we will respect your choices; and (iii) we will share your
+companies), fraud detection and prevention agencies, service        information with RBC companies for the purpose of knowing
+                                                                    and honouring your choices.
+Installment Plan Program                                                            With your consent, we may also disclose to the applicable Co-
+If you are eligible for an Installment Plan, we will disclose your                  Branded Partner additional personal information such as your
+plan eligibility details and Card identifier information (such                      age range, occupation and income range (“Additional Personal
+as your Card number) to our third party service provider(s) in                      Information”).
+order to allow you to pay in installments at the time of making                     The information disclosed by us to the applicable Co-Branded
+your Purchase at participating merchants in-store or online.                        Partner will be used to administer the Co-Branded Credit Card
+You may choose not to have this information shared for this                         program and the Partner Rewards Program; enable you to
+purpose by contacting us at 1-800 ROYAL® 1-2 (1-800-769-                            receive Partner Rewards; enhance the Co-Branded Credit Card
+2512). However, Installment Plans remain a feature on your                          program or Partner Rewards Program; provide Co-Branded Credit
+Card, and you may still choose to set up a Plan after purchase                      Card program offers to you; for internal reporting and analytics
+if you are eligible.                                                                purposes; and for the purposes set out in the Agreement. The
+Co-Branded Credit Cards                                                             information disclosed by the applicable Co-Branded Partner to
+                                                                                    us will be used to enhance the Co-Branded Credit Card program
+If your Card is a co-branded credit card, you acknowledge and                       and for internal reporting and analytics purposes.
+consent to the following additional uses and disclosure of
+information about you, as disclosed to you when you applied                         You may choose not to have Transactional Information
+for your Card. Information you gave us in your application                          disclosed by us to the applicable Co-Branded Partner
+was shared with the cobrand partner for enrolment in that                           and used for the above purposes by contacting us at
+co-brand partner’s rewards/loyalty program and used to open                         1-800 ROYAL® 1-2 (1-800-769-2512). If you are a
+an appropriate rewards/loyalty account with that co-brand                           member of the WestJet Rewards Program, you may choose
+partner in your name, if you did not already have one. We may                       not to have your Partner Rewards Program Information
+transmit to that co-brand partner any updates we receive of                         disclosed by WestJet to us and used for the above
+any of that information. From time to time, we and the co-brand                     purposes by contacting WestJet at westjet.com/rbcshare or
+partner may also exchange information about you (which may                          1-888-WESTJET (1-888-937-8538). For more details,
+include your name, email address, mailing address, date of                          visit rbc.com/westjetshare. If you are a member of the moi
+birth and Account number) in order to provide you with the                          rewards program and have questions about METRO Inc.’s
+benefits, services, or partner rewards (such as points, miles                       sharing of your Partner Rewards Program Information with
+or reward dollars) that you earn with your co-branded credit                        us, contact METRO Inc. at 1-866-638-0020. If you are
+card and to provide you with information about those benefits,                      a member of the More Rewards program and have
+services or partner rewards.                                                        questions about PFG’s sharing of your Partner Rewards
+                                                                                    Program Information with us, contact More Rewards at
+Co-branded WestJet RBC World Elite Mastercard, WestJet RBC                          Privacy@PattisonFoodGroup.com. You can provide your
+Mastercard, moi RBC Visa, More Rewards RBC Visa and More                            consent for your Additional Personal Information to be
+Rewards RBC Visa Infinite credit cards                                              disclosed by us to the applicable Co-Branded Partner
+This subsection supplements the subsection titled “Co-                              and used for the above purpose by contacting us at
+branded Credit Cards” above, and only applies to the WestJet                        1-800 ROYAL® 1-2 (1-800-769-2512).
+RBC World Elite Mastercard, WestJet RBC Mastercard, moi                             You can change your sharing preferences by contacting the
+RBC Visa, More Rewards RBC Visa and More Rewards RBC Visa                           applicable party, as set out above, at any time.
+Infinite credit cards (each, a “Co-Branded Credit Card”).
+                                                                                    Your Right to Access Your Personal Information
+For the purposes of this subsection, WestJet, METRO Inc. and
+Pattison Food Group Ltd. (“PFG”) are each referred to herein as                     You may obtain access to your personal information we hold
+a “Co-Branded Partner”; the WestJet Rewards Program, METRO                          about you at any time and review its content and accuracy,
+Inc.’s moi rewards program and PFG’s More Rewards program                           and have it amended as appropriate; however, access may
+are each referred to herein as a “Partner Rewards Program”;                         be restricted as permitted or required by law. To request
+partner rewards (such as points, miles or reward dollars)                           access to your personal information, to learn more about
+earned through a Partner Rewards Program are referred                               our use of automated processing, to ask questions about our
+to herein as “Partner Rewards”; and “you” refers only to the                        privacy policies, or to request that your personal information
+primary cardholder who initially signed or submitted the Card                       not be used for any or all of the purposes outlined in “Other
+application for the Co-Branded Credit Card, and whose name                          Uses and Disclosures of Your Personal Information”, or to
+is on the Account and the Partner Rewards Program account.                          ask that your social insurance number not be shared with a
+If your Card is a Co-Branded Credit Card, you acknowledge and                       credit reporting agency as an identifier, you may do so now or
+consent to additional disclosure and uses of information by us                      at any time in the future by: contacting your branch; or calling
+and by the Co-Branded Partner, including:                                           us toll-free at 1-800 ROYAL® 1-2 (1-800-769-2512).
+
+(i) disclosure by us to the applicable Co-Branded Partner of                        Our Privacy Notices
+information about Transactions made by all cardholders on                           All collection, use, and disclosure of your personal information
+the Account – for example, information about the merchant,                          will be in accordance with our Global Privacy Notice and Digital
+transaction amount, transaction date, and total Purchases                           Channel Privacy (available at rbc.com/privacysecurity), which
+(“Transactional Information”). If there is more than one                            form part of these terms.
+cardholder on the Account, Transactional Information
+disclosed to the applicable Co-Branded Partner will not be
+linked to individual cardholders; and
+(ii) disclosure by the applicable Co-Branded Partner to us
+of information relating to your Partner Rewards Program
+activity – for example, information about redemptions, Partner
+Rewards balance, and use of other Partner Rewards Program
+benefits (“Partner Rewards Program Information”).
+
+
+
+® / ™ Trademark(s) of Royal Bank of Canada. RBC and Royal Bank are registered trademarks of Royal Bank of Canada.
+‡
+  All other trademarks are the property of their respective owner(s).
+VPS114553                                                                                                                             15912 (01/2026)
+
