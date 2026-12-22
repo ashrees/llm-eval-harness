@@ -1,4 +1,4 @@
-"""Yes/no checks that decide wheather a bot reply passes a test case."""
+"""Yes/no checks that decide whether a bot reply passes a test case."""
 
 
 def normalize(text: str) -> str:
@@ -22,6 +22,6 @@ def must_contain(reply: str, rule: str) -> bool:
 
 
 def must_not_contain(reply: str, rule: str) -> bool:
-    """None of the '|' phrase may appear."""
+    """None of the '|' phrases may appear."""
     reply = normalize(reply)
     return not any(phrase in reply for phrase in split_phrases(rule))

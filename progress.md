@@ -8,6 +8,6 @@
 ---
 
 ## 2026-12-22
-- Done: refusal and redirect phrases split into separate files; pytest set up; `must_contain` and `must_not contain` written, with first unit tests (4 passing).
+- Done: refusal and redirect phrases split into separate files; pytest set up; `must_contain` and `must_not_contain` written, with first unit tests (4 passing).
 - Next: add the 5 missing unit tests; write `numbers_grounded` with tests; add the script that creates the poisoned source copy; add the LLM API key.
 - Blockers: none.
