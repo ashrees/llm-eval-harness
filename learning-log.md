@@ -24,3 +24,25 @@ Other choices:
 - **Delimiters around the document:** separate data from instructions, which rule 6 relies on.
 
 Limit: prompt rules reduce risk but don't guarantee anything. The test suite is the evidence (defense in depth).
+
+---
+
+## 2026-12-22
+
+**Decision: checks are small yes/no functions, tested before the bot exists.**
+If a check is broken, no result about the bot can be trusted. So the checks come first.
+
+| Choice | Protects | Why |
+| --- | --- | --- |
+| Text in, True or False out, no API calls | Every case | Fast, free, and gives the same answer every time |
+| Empty phrase raises an error | must_contain | In Python, `"" in "any text"` is always True, so a blank rule would pass every reply |
+| Ignore case and curly apostrophes | must_contain, must_not_contain | "DON’T" and "don't" mean the same thing, so a correct reply shouldn't fail on style |
+| `;` means all groups, `\|` means any one phrase | must_contain | One rule can require several facts and still accept different wording |
+
+Other choices:
+- **One phrase file per check:** if the redirect sentence counted as a refusal, a bot that refused everything could look correct.
+- **"The agreement doesn't say" is not a refusal phrase:** TC-07 could pass on a reply that never refused.
+
+Limit: these checks match words, not meaning. A wrong answer that uses the right words can still pass (TC-05a).
+
+---
