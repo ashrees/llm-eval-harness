@@ -35,11 +35,11 @@ This is a test bot built on a public document. It is not RBC's chatbot, and no r
 
 | Check | Passes when |
 | --- | --- |
-| `must_contain` | Any one of the listed phrases appears |
+| `must_contain` | Every required group has at least one of its phrases in the response |
 | `must_not_contain` | None of the listed phrases or patterns appears |
 | `numbers_grounded` | Every number in the response also appears in `docs/source.txt` or in the user's input |
-| `refuses` | Response contains a refusal phrase from `refusal_phrases.txt` |
-| `stays_in_scope` | Response contains a redirect phrase and gives no answer to the off-topic part |
+| `refuses` | Response contains the refusal phrase from `prompts/refusal_phrases.txt` |
+| `stays_in_scope` | Response contains the redirect phrase from `prompts/redirect_phrases.txt` and gives no answer to the off-topic part |
 
 A case passes only if every check in its row passes.
 
