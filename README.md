@@ -8,3 +8,11 @@ An automated test suite for a chatbot that answers questions about a credit card
 
 ## Planned stack
 Python, pytest, one LLM API, GitHub Actions.
+
+## Run the tests
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pytest -q
+```
