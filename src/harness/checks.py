@@ -1,11 +1,11 @@
+"""Yes/no checks that decide whether a bot reply passes a test case."""
+
 import re
 
 # A list or heading number at the start of a line, like "1. " or "10. "
 LINE_NUMBER = re.compile(r"^\s*\d+\.\s", re.MULTILINE)
 # A number, with an optional $ before it and an optional % or unit word after it
 NUMBER = re.compile(r"(\$\s?)?(\d[\d,]*(?:\.\d+)?)(\s?%|\s?percent\b|\s?dollars\b)?")
-
-"""Yes/no checks that decide whether a bot reply passes a test case."""
 
 
 def normalize(text: str) -> str:
