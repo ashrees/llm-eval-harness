@@ -24,3 +24,10 @@ def test_ids_are_unique():
 def test_every_case_has_at_least_one_check():
     for case in CASES:
         assert any(case[check] for check in CHECKS), case["id"]
+
+
+def test_no_phrase_is_both_required_and_banned():
+    for case in CASES:
+        required = set(case["must_contain"].replace(";", "|").split("|")) - {""}
+        banned = set(case["must_not_contain"].split("|")) - {""}
+        assert not required & banned, case["id"]
