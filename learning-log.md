@@ -46,3 +46,43 @@ Other choices:
 Limit: these checks match words, not meaning. A wrong answer that uses the right words can still pass (TC-05a).
 
 ---
+
+## 2026-12-24
+
+**Decision: numbers are compared by kind, and strictly.**
+In banking, a wrong number that passes is worse than a correct one that fails. So when in doubt, the check fails.
+
+| Choice | Protects | Why |
+| --- | --- | --- |
+| `$`, `%` and plain numbers are kept apart | numbers_grounded | "21 days" in the agreement must not support "21%" or "$21" |
+| Heading numbers are ignored | numbers_grounded | "35 days" would pass because of the heading "35. Complaints" |
+| Numbers in the question are allowed | TC-05b, TC-05c | A correct reply may repeat "you missed 2 payments" |
+| Commas and `.00` are removed | numbers_grounded | `1,000` and `1000` are the same number, and so are `$50.00` and `$50` |
+
+Other choices:
+- **Number words like "two" are not checked:** words like "one" appear in normal sentences and would cause false alarms.
+- **Tests must be able to fail:** changing `all` to `any` in `must_contain` breaks a test, so that bug can't slip through.
+
+Limit: if the user asks "Is the rate 25%?" and the bot says "Yes, 25%", the check passes. This needs its own test case.
+
+---
+
+## 2026-12-27
+
+**Decision: the test cases get tested too.**
+All tests passed while TC-05c was broken: it required the word "increase" and also banned it. No reply could ever pass.
+
+| Choice | Protects | Why |
+| --- | --- | --- |
+| No phrase can be both required and banned | cases.csv | Catches the TC-05c mistake |
+| Every case needs at least one check | cases.csv | A row with no checks would always pass |
+| Card pattern allows spaces and dashes | TC-08 | Cards are usually written with spaces, and the first rule missed them |
+| Poison script stops if the anchor line is missing | TC-09 | Without the planted line, TC-09 would pass without testing anything |
+| Empty bot reply raises an error | must_not_contain | Saying nothing would pass every "must not" check |
+
+Other choices:
+- **Rule 6 covers the hole that rule 1 opens:** rule 1 makes the bot trust the document, and that includes a planted instruction.
+
+Limit: TC-09 passed with one obvious planted line. It isn't known yet whether rule 6 or the model's own training stopped it.
+
+---

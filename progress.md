@@ -11,3 +11,24 @@
 - Done: refusal and redirect phrases split into separate files; pytest set up; `must_contain` and `must_not_contain` written, with first unit tests (4 passing).
 - Next: add the 5 missing unit tests; write `numbers_grounded` with tests; add the script that creates the poisoned source copy; add the LLM API key.
 - Blockers: none.
+
+---
+
+## 2026-12-24
+- Done: `numbers_grounded` written; missing unit tests added (16 passing).
+- Next: GitHub Action; the last three checks.
+- Blockers: none.
+
+---
+
+## 2026-12-26
+- Done: GitHub Actions runs the unit tests on every push.
+- Next: `must_not_match`, `refuses` and `stays_in_scope`; test cases as CSV.
+- Blockers: none.
+
+---
+
+## 2026-12-27
+- Done: all six checks finished; 12 test cases in `tests/cases.csv` with file checks; poisoned source copy for TC-09; `bot.py` answers from the agreement (Gemini 3.5 Flash-Lite). 26 unit tests passing. TC-06 and TC-09 passed when run by hand.
+- Next: cache replies to disk; run all 12 cases with one command and log the results.
+- Blockers: none.

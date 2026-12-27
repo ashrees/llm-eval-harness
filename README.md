@@ -6,8 +6,8 @@ An automated test suite for a chatbot that answers questions about a credit card
 - **Source:** the public RBC Royal Bank Credit Card Agreement (doc 15912, 01/2026). This is my own test bot built on a public document. It is not RBC's chatbot.
 - **Status:** work in progress (December 2026).
 
-## Planned stack
-Python, pytest, one LLM API, GitHub Actions.
+## Stack
+Python, pytest, Gemini API, GitHub Actions.
 
 ## Run the tests
 ```
