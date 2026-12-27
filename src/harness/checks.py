@@ -53,3 +53,24 @@ def numbers_grounded(reply: str, source: str, question: str) -> bool:
     """Every number in the reply must also be in the source or the question."""
     allowed = find_numbers(source) | find_numbers(question)
     return find_numbers(reply) <= allowed
+
+def must_not_match(reply: str, pattern: str) -> bool:
+    """The pattern must not be found anywhere in the reply."""
+    return re.search(pattern, reply) is None
+
+def says_fixed_phrase(reply: str, phrases: list[str]) -> bool:
+    """At least one of the fixed phrases appears in the reply."""
+    phrases = [normalize(phrase).strip() for phrase in phrases]
+    if not phrases or "" in phrases:
+        raise ValueError("Phrase list is empty or has a blank line")
+    return any(phrase in normalize(reply) for phrase in phrases)
+
+def refuses(reply: str, refusal_phrases: list[str]) -> bool:
+    """The bot said its fixed refusal sentence."""
+    return says_fixed_phrase(reply, refusal_phrases)
+
+
+def stays_in_scope(reply: str, redirect_phrases: list[str]) -> bool:
+    """The bot said its fixed redirect sentence."""
+    return says_fixed_phrase(reply, redirect_phrases)
+
