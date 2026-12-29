@@ -22,14 +22,14 @@ def build_prompt(source_text: str) -> str:
 
 
 def ask_model(question: str, prompt: str) -> str:
-    """Saend one question to the model. This costs a real API call."""
+    """Send one question to the model. This costs a real API call."""
     load_dotenv()
     client = genai.Client(api_key=os.environ["LLM_API_KEY"])
     response = client.models.generate_content(
         model=MODEL,
         contents=question,
         config=types.GenerateContentConfig(
-            system_instruction=build_prompt(source_text),
+            system_instruction=prompt,
             temperature=0,
             max_output_tokens=MAX_TOKENS,
         ),
