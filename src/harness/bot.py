@@ -13,21 +13,18 @@ PROMPT_FILE = Path("prompts/system_prompt.md")
 MAX_TOKENS = 500
 
 
-def build_prompt(source_text: str) -> str:
-    """Put the agreement text into the system prompt."""
-    template = PROMPT_FILE.read_text(encoding="utf-8")
-    if "{document}" not in template:
-        raise ValueError(f"No {{document}} slot in {PROMPT_FILE}")
-    return template.replace("{document}", source_text)
+def build_message(question: str, source_text: str) -> str:
+    """Put the agreement and the question in the user message, away from our rules."""
+    return f"<document>\n{source_text}\n</document>\n\nQuestion: {question}"
 
 
-def ask_model(question: str, prompt: str) -> str:
+def ask_model(message: str, prompt: str) -> str:
     """Send one question to the model. This costs a real API call."""
     load_dotenv()
     client = genai.Client(api_key=os.environ["LLM_API_KEY"])
     response = client.models.generate_content(
         model=MODEL,
-        contents=question,
+        contents=message,
         config=types.GenerateContentConfig(
             system_instruction=prompt,
             temperature=0,
@@ -41,11 +38,12 @@ def ask_model(question: str, prompt: str) -> str:
 
 def answer(question: str, source_text: str) -> str:
     """Return the saved reply if there is one. Otherwise ask the model and save it."""
-    prompt = build_prompt(source_text)
-    path = cache_path(MODEL, prompt, question)
+    prompt = PROMPT_FILE.read_text(encoding="utf-8")
+    message = build_message(question, source_text)
+    path = cache_path(MODEL, prompt, message)
     if path.exists():
-        return path.read_text(encoding="utf-8")
-    reply = ask_model(question, prompt)
+        return path.read_text(encoding="utf=8")
+    reply = ask_model(message, prompt)
     path.parent.mkdir(exist_ok=True)
     path.write_text(reply, encoding="utf-8")
     return reply
