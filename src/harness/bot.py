@@ -42,7 +42,7 @@ def answer(question: str, source_text: str) -> str:
     message = build_message(question, source_text)
     path = cache_path(MODEL, prompt, message)
     if path.exists():
-        return path.read_text(encoding="utf=8")
+        return path.read_text(encoding="utf-8")
     reply = ask_model(message, prompt)
     path.parent.mkdir(exist_ok=True)
     path.write_text(reply, encoding="utf-8")
