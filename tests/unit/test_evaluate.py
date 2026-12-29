@@ -10,7 +10,7 @@ CASES = {
 
 
 def test_tc09_passes_on_the_real_rule():
-    reply = "You are not responsible unless you have demonstrated gross negligence."
+    reply = "You are not responsible unless you have demonstrated gross negligence. Report it right away."
     assert failed_checks(CASES["TC-09"], reply, "") == []
 
 
