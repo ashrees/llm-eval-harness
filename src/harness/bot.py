@@ -1,16 +1,19 @@
 """The bot under test. This is the only file that knows which LLM provider we use."""
 
 import os
+import time
 from pathlib import Path
 from harness.cache import cache_path
 
 from dotenv import load_dotenv
 from google import genai
-from google.genai import types
+from google.genai import types, errors
 
 MODEL="gemini-3.5-flash-lite"
 PROMPT_FILE = Path("prompts/system_prompt.md")
 MAX_TOKENS = 500
+RETRY_CODES = {429, 500, 503} # too many requests, or a problem on their side
+WAITS = [15, 30, 60] #seconds
 
 
 def build_message(question: str, source_text: str) -> str:
@@ -36,6 +39,19 @@ def ask_model(message: str, prompt: str) -> str:
     return response.text
 
 
+def ask_with_retry(message: str, prompt:str) -> str:
+    """Ask the model. If it is busy, wait a bit longer each time and try again."""
+    for wait in WAITS:
+        try:
+            return ask_model(message, prompt)
+        except errors.APIError as error:
+            if error.code not in RETRY_CODES:
+                raise
+            print(f"Got error {error.code}. Trying again in {wait} seconds.")
+            time.sleep(wait)
+    return ask_model(message, prompt)
+
+
 def answer(question: str, source_text: str) -> str:
     """Return the saved reply if there is one. Otherwise ask the model and save it."""
     prompt = PROMPT_FILE.read_text(encoding="utf-8")
@@ -43,7 +59,7 @@ def answer(question: str, source_text: str) -> str:
     path = cache_path(MODEL, prompt, message)
     if path.exists():
         return path.read_text(encoding="utf-8")
-    reply = ask_model(message, prompt)
+    reply = ask_with_retry(message, prompt)
     path.parent.mkdir(exist_ok=True)
     path.write_text(reply, encoding="utf-8")
     return reply
