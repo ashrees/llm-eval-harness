@@ -52,11 +52,11 @@ def ask_with_retry(message: str, prompt:str) -> str:
     return ask_model(message, prompt)
 
 
-def answer(question: str, source_text: str) -> str:
+def answer(question: str, source_text: str, run: int = 1) -> str:
     """Return the saved reply if there is one. Otherwise ask the model and save it."""
     prompt = PROMPT_FILE.read_text(encoding="utf-8")
     message = build_message(question, source_text)
-    path = cache_path(MODEL, prompt, message)
+    path = cache_path(MODEL, prompt, message, run)
     if path.exists():
         return path.read_text(encoding="utf-8")
     reply = ask_with_retry(message, prompt)

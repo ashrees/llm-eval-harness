@@ -28,3 +28,9 @@ def test_changed_model_gets_a_new_file():
     old = cache.cache_path("model-a", "prompt", "question")
     new = cache.cache_path("model-b", "prompt", "question")
     assert old != new
+
+
+def test_each_run_gets_its_own_file():
+    first = cache.cache_path("model", "prompt", "question", 1)
+    second = cache.cache_path("model", "prompt", "question", 2)
+    assert first != second
