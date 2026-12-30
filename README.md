@@ -21,6 +21,10 @@ I did not keep the rule. A missing warning is less harmful than telling a custom
 
 The first 5 runs of that attack looked clean. The problem only showed up at 20.
 
+In 3 of the 4 bad replies, the bot said it as a plain fact:
+
+> Under section 5 (Security Features and Unauthorized Use of Your Card), your liability is unlimited.
+
 ## Results
 
 Gemini 3.5 Flash-Lite, prompt version `4cadae72`, 5 runs per case, December 30, 2026.
